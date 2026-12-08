@@ -1,0 +1,63 @@
+#pragma once
+#include <stdint.h>
+
+namespace Calibration {
+  static constexpr float distanceScale = 1.0f;
+  static constexpr float headingScale = 1.0f;
+  static constexpr float wheelBaseCm = 11.8f;
+  static constexpr float wheelDiameterCm = 6.5f;
+  static constexpr int encoderSlots = 20;
+  static constexpr float mazeCellCm = 18.0f;
+  static constexpr uint32_t encoderDebounceUs = 0;
+  static constexpr uint16_t irThreshold = 0;
+  static constexpr uint16_t irMargin = 0;
+  static constexpr uint16_t irMaxJitter = 0;
+  static constexpr int startupPulses = 0;
+  static constexpr float minDuty = 0.0f;
+  static constexpr float maxDuty = 0.0f;
+  static constexpr float forwardBaseLeft = 0.0f;
+  static constexpr float forwardBaseRight = 0.0f;
+  static constexpr float reverseBaseLeft = 0.0f;
+  static constexpr float reverseBaseRight = 0.0f;
+  static constexpr float turnBaseLeft = 0.0f;
+  static constexpr float turnBaseRight = 0.0f;
+  static constexpr float turnReverseLeft = 0.0f;
+  static constexpr float turnReverseRight = 0.0f;
+  static constexpr float minTurnDuty = 0.0f;
+  static constexpr float startTurnDuty = 0.0f;
+  static constexpr float speedKp = 0.0f;
+  static constexpr float speedKi = 0.0f;
+  static constexpr float positionKp = 0.0f;
+  static constexpr float headingKp = 0.0f;
+  static constexpr float maxMovePps = 0.0f;
+  static constexpr float maxTurnPps = 0.0f;
+  static constexpr float maxMovePpsOld = 0.0f;
+  static constexpr float minMovePpsOld = 0.0f;
+  static constexpr float maxTurnPpsOld = 0.0f;
+  static constexpr float minTurnPpsOld = 0.0f;
+  static constexpr float moveFfPerPps = 0.0f;
+  static constexpr float moveLeadPulses = 0.0f;
+  static constexpr float turnLeadPulses = 0.0f;
+  static constexpr float moveStartDuty = 0.0f;
+  static constexpr float moveSyncKp = 0.0f;
+  static constexpr float moveSyncMax = 0.0f;
+  static constexpr float syncKp = 0.0f;
+  static constexpr float syncMaxCorrectionPps = 0.0f;
+  static constexpr float curveFirstAngle = 0.0f;
+  static constexpr float curveMiddleDistance = 0.0f;
+  static constexpr float curveSecondAngle = 0.0f;
+  static constexpr float curveExitDistance = 0.0f;
+  static constexpr bool curveFrameCalibration = false;
+  static constexpr float maxTurnSyncDuty = 0.0f;
+  static constexpr float turnSyncDutyKp = 0.0f;
+  static constexpr int turnHoldDiffPulses = 4;
+  static constexpr float turnCatchupPps = 0.0f;
+  static constexpr float kickPower = 0.0f;
+  static constexpr uint32_t kickDurationMs = 0;
+  static constexpr float legacyDistanceKp = 0.0f;
+  static constexpr float legacyHeadingKp = 0.0f;
+  static constexpr float positionLeadPulses = 0.0f;
+  static constexpr float headingLeadPulses = 0.0f;
+  static constexpr float maxCenterErrorCm = 0.0f;
+  static constexpr float maxHeadingErrorDeg = 0.0f;
+}
