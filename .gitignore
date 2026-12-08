@@ -1,0 +1,11 @@
+**/Calibration.local.h
+*.elf
+*.bin
+*.map
+*.hex
+*.o
+*.d
+build/
+.vscode/
+.idea/
+.DS_Store
